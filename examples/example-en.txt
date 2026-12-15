@@ -1,0 +1,19 @@
+lang: en
+kind: cover
+company: Example Systems
+position: Software Engineer
+to_name: Jane Smith
+to_honorific: ms
+to_role: Engineering Manager
+address: 10 Example Street | London | United Kingdom
+ref: ENG-042
+enclosure: CV
+---
+I am applying for the {position} position at {company}. I would like to help your team build tools that make it easier for developers to test their software.
+
+In my current role, I maintain an **open-source testing library**. Two recent changes came directly from conversations with our users.
+
+- I added a command to reproduce a failed test locally.
+- I wrote a guide to debugging intermittent failures.
+
+I would be happy to discuss these projects in an interview.

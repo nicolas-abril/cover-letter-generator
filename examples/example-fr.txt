@@ -1,0 +1,13 @@
+lang: fr
+kind: cover
+company: Exemple SAS
+position: ingénieur logiciel
+to_role: Service recrutement
+address: 12 rue de l’Exemple | 75001 Paris
+enclosure: CV
+---
+Je vous adresse ma candidature au poste d’ingénieur logiciel chez {company}. Je souhaite contribuer au développement des outils de test de votre équipe.
+
+Je participe à la maintenance d’une **bibliothèque de tests** libre. À la demande des utilisateurs, j’ai ajouté une commande pour reproduire les échecs de tests en local et rédigé un guide de débogage.
+
+Je serais heureux de vous présenter ces travaux lors d’un entretien.

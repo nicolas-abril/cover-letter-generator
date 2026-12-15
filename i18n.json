@@ -1,0 +1,99 @@
+{
+  "en": {
+    "kind": {"cover": "Cover Letter", "motivation": "Motivation Letter"},
+    "subject_prefix": "",
+    "subject_job": "Application for the position of {position}",
+    "subject_program": "Application to the {program}",
+    "ref": " (ref. {ref})",
+    "address": {"ms": "Ms {name}", "mr": "Mr {name}", "none": "{name}"},
+    "greeting": {
+      "ms": "Dear Ms {surname},", "mr": "Dear Mr {surname},", "named": "Dear {name},",
+      "generic": "Dear Hiring Manager,", "generic_program": "Dear Admissions Committee,"
+    },
+    "closing": "Sincerely,",
+    "date": "{day} {month} {year}",
+    "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+    "enclosure": "Enclosure: {x}"
+  },
+  "fr": {
+    "kind": {"cover": "Lettre de motivation", "motivation": "Lettre de motivation"},
+    "subject_prefix": "Objet : ",
+    "elide": true,
+    "subject_job": "Candidature au poste de {position}",
+    "subject_program": "Candidature au programme {program}",
+    "ref": " (réf. {ref})",
+    "address": {"ms": "À l'attention de Madame {name}", "mr": "À l'attention de Monsieur {name}", "none": "À l'attention de {name}"},
+    "greeting": {
+      "ms": "Madame,", "mr": "Monsieur,", "named": "Madame, Monsieur,",
+      "generic": "Madame, Monsieur,", "generic_program": "Madame, Monsieur,"
+    },
+    "closing": "Je vous prie d'agréer, {appel}, l'expression de mes salutations distinguées.",
+    "date": "{city}, le {day1} {month} {year}",
+    "months": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+    "enclosure": "P. J. : {x}"
+  },
+  "pt": {
+    "kind": {"cover": "Carta de apresentação", "motivation": "Carta de motivação"},
+    "subject_prefix": "Assunto: ",
+    "subject_job": "Candidatura à vaga de {position}",
+    "subject_program": "Candidatura ao programa {program}",
+    "ref": " (ref. {ref})",
+    "address": {"ms": "A/C Sra. {name}", "mr": "A/C Sr. {name}", "none": "A/C {name}"},
+    "greeting": {
+      "ms": "Prezada Sra. {surname},", "mr": "Prezado Sr. {surname},", "named": "Prezado(a) {name},",
+      "generic": "Prezados(as),", "generic_program": "Prezada Comissão de Seleção,"
+    },
+    "closing": "Atenciosamente,",
+    "date": "{city}, {day} de {month} de {year}",
+    "months": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
+    "enclosure": "Anexo: {x}"
+  },
+  "es": {
+    "kind": {"cover": "Carta de presentación", "motivation": "Carta de motivación"},
+    "subject_prefix": "Asunto: ",
+    "subject_job": "Candidatura al puesto de {position}",
+    "subject_program": "Solicitud de admisión al programa {program}",
+    "ref": " (ref. {ref})",
+    "address": {"ms": "A la atención de la Sra. {name}", "mr": "A la atención del Sr. {name}", "none": "A la atención de {name}"},
+    "greeting": {
+      "ms": "Estimada Sra. {surname}:", "mr": "Estimado Sr. {surname}:", "named": "Estimado/a {name}:",
+      "generic": "Estimado equipo de selección:", "generic_program": "Estimado comité de admisión:"
+    },
+    "closing": "Atentamente,",
+    "date": "{city}, {day} de {month} de {year}",
+    "months": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+    "enclosure": "Adjunto: {x}"
+  },
+  "de": {
+    "kind": {"cover": "Anschreiben", "motivation": "Motivationsschreiben"},
+    "subject_prefix": "",
+    "subject_job": "Bewerbung als {position}",
+    "subject_program": "Bewerbung für den Studiengang {program}",
+    "ref": " (Kennziffer {ref})",
+    "address": {"ms": "Frau {name}", "mr": "Herrn {name}", "none": "{name}"},
+    "greeting": {
+      "ms": "Sehr geehrte Frau {surname},", "mr": "Sehr geehrter Herr {surname},", "named": "Guten Tag {name},",
+      "generic": "Sehr geehrte Damen und Herren,", "generic_program": "Sehr geehrte Damen und Herren,"
+    },
+    "closing": "Mit freundlichen Grüßen",
+    "date": "{city}, {day}. {month} {year}",
+    "months": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
+    "enclosure": "Anlage: {x}"
+  },
+  "it": {
+    "kind": {"cover": "Lettera di presentazione", "motivation": "Lettera motivazionale"},
+    "subject_prefix": "Oggetto: ",
+    "subject_job": "Candidatura per la posizione di {position}",
+    "subject_program": "Candidatura al programma {program}",
+    "ref": " (rif. {ref})",
+    "address": {"ms": "Alla c.a. della Sig.ra {name}", "mr": "Alla c.a. del Sig. {name}", "none": "Alla c.a. di {name}"},
+    "greeting": {
+      "ms": "Gentile Sig.ra {surname},", "mr": "Gentile Sig. {surname},", "named": "Gentile {name},",
+      "generic": "Gentile Responsabile della selezione,", "generic_program": "Gentile Commissione,"
+    },
+    "closing": "Cordiali saluti,",
+    "date": "{city}, {day} {month} {year}",
+    "months": ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
+    "enclosure": "Allegato: {x}"
+  }
+}

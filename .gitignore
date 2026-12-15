@@ -8,3 +8,13 @@ cv_test_*.pdf
 icon_preview.pdf
 whale_test.pdf
 selftest_output.pdf
+
+# Local cover letter inputs and generated documents
+/.venv/
+/profile*.json
+!/profile.example.json
+/letters/
+/out/
+/cv/
+/signature*
+*.pdf

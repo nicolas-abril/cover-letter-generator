@@ -1,0 +1,17 @@
+{
+  "name": "Alex Morgan",
+  "city": "Paris",
+  "title": {
+    "en": "Software Engineer",
+    "fr": "Ingénieur logiciel"
+  },
+  "subtitle": {
+    "en": "Developer tools and open-source software",
+    "fr": "Outils de développement et logiciels libres"
+  },
+  "contact": [
+    {"kind": "email", "text": "alex@example.org", "url": "mailto:alex@example.org"},
+    {"kind": "location", "text": "Paris, France"},
+    {"kind": "web", "text": "example.org", "url": "https://example.org"}
+  ]
+}
